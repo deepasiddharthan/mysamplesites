@@ -1,2 +1,2 @@
 # mysamplesites
-My Blog Spots
+Samples
